@@ -42,5 +42,8 @@ To create a 3D model from given orthographic projection.
 
 ## OUTPUT:
 
+<img width="1493" height="1054" alt="Engineering Drawing of Clevis Assembly" src="https://github.com/user-attachments/assets/2d3bcd27-bd5c-4ee0-9861-c6d7647d58a8" />
+
+
 ## RESULT:
 Thus, 3D model is created from orthographic projection.
